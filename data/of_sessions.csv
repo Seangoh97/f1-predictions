@@ -342,3 +342,4 @@ session_key,session_type,session_name,date_start,date_end,meeting_key,circuit_ke
 11421,Practice,Practice 1,2026-11-27T13:30:00+00:00,2026-11-27T14:30:00+00:00,1301,150,Lusail,149,QAT,Qatar,Lusail,03:00:00,2026,False
 11422,Practice,Practice 2,2026-11-27T17:00:00+00:00,2026-11-27T18:00:00+00:00,1301,150,Lusail,149,QAT,Qatar,Lusail,03:00:00,2026,False
 11423,Practice,Practice 3,2026-11-28T14:30:00+00:00,2026-11-28T15:30:00+00:00,1301,150,Lusail,149,QAT,Qatar,Lusail,03:00:00,2026,False
+11428,Race,Race,2026-11-29T16:00:00+00:00,2026-11-29T18:00:00+00:00,1301,150,Lusail,149,QAT,Qatar,Lusail,03:00:00,2026,False

@@ -3919,3 +3919,25 @@ season,round,date,number,circuit,driver,team,grid,position,status,points,laps
 2026,21,2026-11-22,41,vegas,arvid_lindblad,rb,5,20,Retired,0.0,19
 2026,21,2026-11-22,11,vegas,perez,cadillac,16,21,Retired,0.0,17
 2026,21,2026-11-22,23,vegas,albon,williams,14,22,Did not start,0.0,0
+2026,22,2026-11-29,12,losail,antonelli,mercedes,2,1,Finished,25.0,57
+2026,22,2026-11-29,63,losail,russell,mercedes,1,2,Finished,18.0,57
+2026,22,2026-11-29,81,losail,piastri,mclaren,4,3,Finished,15.0,57
+2026,22,2026-11-29,3,losail,max_verstappen,red_bull,6,4,Finished,12.0,57
+2026,22,2026-11-29,1,losail,norris,mclaren,3,5,Finished,10.0,57
+2026,22,2026-11-29,44,losail,hamilton,ferrari,9,6,Finished,8.0,57
+2026,22,2026-11-29,16,losail,leclerc,ferrari,7,7,Finished,6.0,57
+2026,22,2026-11-29,6,losail,hadjar,red_bull,5,8,Finished,4.0,57
+2026,22,2026-11-29,30,losail,lawson,rb,10,9,Lapped,2.0,56
+2026,22,2026-11-29,5,losail,bortoleto,audi,13,10,Lapped,1.0,56
+2026,22,2026-11-29,87,losail,bearman,haas,11,11,Lapped,0.0,56
+2026,22,2026-11-29,27,losail,hulkenberg,audi,15,12,Lapped,0.0,56
+2026,22,2026-11-29,43,losail,colapinto,alpine,14,13,Lapped,0.0,56
+2026,22,2026-11-29,10,losail,gasly,alpine,12,14,Lapped,0.0,56
+2026,22,2026-11-29,55,losail,sainz,williams,16,15,Lapped,0.0,56
+2026,22,2026-11-29,51,losail,rafael_camara,haas,18,16,Lapped,0.0,56
+2026,22,2026-11-29,23,losail,albon,williams,17,17,Lapped,0.0,55
+2026,22,2026-11-29,11,losail,perez,cadillac,22,18,Lapped,0.0,55
+2026,22,2026-11-29,77,losail,bottas,cadillac,21,19,Lapped,0.0,54
+2026,22,2026-11-29,14,losail,alonso,aston_martin,19,20,Retired,0.0,34
+2026,22,2026-11-29,18,losail,stroll,aston_martin,20,21,Retired,0.0,25
+2026,22,2026-11-29,41,losail,arvid_lindblad,rb,8,22,Retired,0.0,12
