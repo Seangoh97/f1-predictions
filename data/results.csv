@@ -3944,8 +3944,8 @@ season,round,date,number,circuit,driver,team,grid,position,status,points,laps
 2026,23,2026-12-06,3,yas_marina,max_verstappen,red_bull,4,1,Finished,25.0,58
 2026,23,2026-12-06,81,yas_marina,piastri,mclaren,5,2,Finished,18.0,58
 2026,23,2026-12-06,12,yas_marina,antonelli,mercedes,2,3,Finished,15.0,58
-2026,23,2026-12-06,1,yas_marina,norris,mclaren,7,4,Finished,12.0,58
-2026,23,2026-12-06,63,yas_marina,russell,mercedes,3,5,Finished,10.0,58
+2026,23,2026-12-06,63,yas_marina,russell,mercedes,3,4,Finished,12.0,58
+2026,23,2026-12-06,1,yas_marina,norris,mclaren,7,5,Finished,10.0,58
 2026,23,2026-12-06,44,yas_marina,hamilton,ferrari,6,6,Finished,8.0,58
 2026,23,2026-12-06,16,yas_marina,leclerc,ferrari,8,7,Finished,6.0,58
 2026,23,2026-12-06,6,yas_marina,hadjar,red_bull,1,8,Finished,4.0,58
