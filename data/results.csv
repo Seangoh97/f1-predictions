@@ -3577,7 +3577,7 @@ season,round,date,number,circuit,driver,team,grid,position,status,points,laps
 2026,6,2026-06-07,23,monaco,albon,williams,11,8,Finished,4.0,78
 2026,6,2026-06-07,31,monaco,ocon,haas,17,9,Finished,2.0,78
 2026,6,2026-06-07,14,monaco,alonso,aston_martin,21,10,Finished,1.0,78
-2026,6,2026-06-07,5,monaco,bortoleto,audi,16,11,Finished,0.0,78
+2026,6,2026-06-07,5,monaco,bortoleto,audi,23,11,Finished,0.0,78
 2026,6,2026-06-07,63,monaco,russell,mercedes,6,12,Finished,0.0,78
 2026,6,2026-06-07,27,monaco,hulkenberg,audi,13,13,Finished,0.0,78
 2026,6,2026-06-07,43,monaco,colapinto,alpine,14,14,Finished,0.0,78
@@ -3650,7 +3650,7 @@ season,round,date,number,circuit,driver,team,grid,position,status,points,laps
 2026,9,2026-07-05,12,silverstone,antonelli,mercedes,1,15,Finished,0.0,52
 2026,9,2026-07-05,77,silverstone,bottas,cadillac,18,16,Finished,0.0,52
 2026,9,2026-07-05,55,silverstone,sainz,williams,14,17,Lapped,0.0,51
-2026,9,2026-07-05,14,silverstone,alonso,aston_martin,21,18,Lapped,0.0,51
+2026,9,2026-07-05,14,silverstone,alonso,aston_martin,23,18,Lapped,0.0,51
 2026,9,2026-07-05,18,silverstone,stroll,aston_martin,22,19,Lapped,0.0,51
 2026,9,2026-07-05,3,silverstone,max_verstappen,red_bull,7,20,Retired,0.0,46
 2026,9,2026-07-05,23,silverstone,albon,williams,16,21,Retired,0.0,43
@@ -3910,7 +3910,7 @@ season,round,date,number,circuit,driver,team,grid,position,status,points,laps
 2026,21,2026-11-22,27,vegas,hulkenberg,audi,12,11,Finished,0.0,50
 2026,21,2026-11-22,5,vegas,bortoleto,audi,13,12,Finished,0.0,50
 2026,21,2026-11-22,87,vegas,bearman,haas,22,13,Finished,0.0,50
-2026,21,2026-11-22,30,vegas,lawson,rb,7,14,Finished,0.0,50
+2026,21,2026-11-22,30,vegas,lawson,rb,23,14,Finished,0.0,50
 2026,21,2026-11-22,6,vegas,hadjar,red_bull,4,15,Finished,0.0,50
 2026,21,2026-11-22,51,vegas,rafael_camara,haas,15,16,Finished,0.0,50
 2026,21,2026-11-22,18,vegas,stroll,aston_martin,21,17,Finished,0.0,50
